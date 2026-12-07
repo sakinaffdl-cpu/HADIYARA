@@ -1,0 +1,372 @@
+import type { Category, Coupon, Product, StoreSettings } from '../types/ecommerce';
+
+export const HERO_CAMPAIGN_IMAGE = '/src/assets/images/hero_luxury_handbags_1795428522397.jpg';
+export const PROMO_BANNER_IMAGE = '/src/assets/images/promo_atelier_campaign_1795428520777.jpg';
+export const STORY_ATELIER_IMAGE = '/src/assets/images/story_craftsmanship_1795428522045.jpg';
+
+export const TESTIMONIAL_ITEMS = [
+  {
+    id: 'rev-1',
+    name: 'Ananya Deshmukh',
+    location: 'Mumbai · Architect',
+    rating: 5,
+    avatar: '/src/assets/images/portrait_client_one_1795428520624.jpg',
+    quote:
+      'The Céleste Tote in Dark Espresso holds my 14-inch laptop and sketchbook effortlessly without ever losing its architectural line. After six months of daily travel, the leather patina looks even richer.',
+  },
+  {
+    id: 'rev-2',
+    name: 'Meera Kapoor',
+    location: 'New Delhi · Art Curator',
+    rating: 5,
+    avatar: '/src/assets/images/portrait_client_two_1795428520493.jpg',
+    quote:
+      'I ordered the Margaux Top-Handle in Alabaster Ivory for gallery openings. The brushed brass lock feels substantial, and the suede-lined interior keeps everything organized with quiet grace.',
+  },
+  {
+    id: 'rev-3',
+    name: 'Rhea Nair',
+    location: 'Bengaluru · Creative Director',
+    rating: 5,
+    avatar: '/src/assets/images/portrait_client_three_1795428521096.jpg',
+    quote:
+      'Switching between the Sandstone Taupe shoulder bag and the Moss Olive bucket bag has elevated my entire travel capsule. Packaging, leather aroma, and stitch work rival legacy Parisian houses.',
+  },
+];
+
+export const SEED_SETTINGS: StoreSettings = {
+  brandName: 'Maison Solène',
+  announcementText: 'Complimentary Express Shipping on Orders Above ₹25,000 · Use Code SOLENE10 for 10% Off',
+  heroHeadline: 'Elegance in Every Detail',
+  heroSubheadline:
+    'Sculpted silhouettes in vegetable-tanned full-grain calfskin and supple Italian suede, crafted for unhurried everyday elegance.',
+  heroImageUrl: HERO_CAMPAIGN_IMAGE,
+  promoHeadline: 'The Autumn Atelier Capsule',
+  promoSubheadline:
+    'Earth-toned architectural carryalls in sandstone taupe, muted olive, and deep espresso — finished with solid brushed brass.',
+  promoImageUrl: PROMO_BANNER_IMAGE,
+  storyHeadline: 'Crafted in Quiet Heritage Workshops',
+  storyText:
+    'Every Maison Solène silhouette begins with hand-selected full-grain hides and waxed linen thread. Our artisans spend up to eighteen hours hand-skiving edges, setting solid brass clasps, and lining interiors in bonded lambskin suede so each piece ages with poise.',
+  storyImageUrl: STORY_ATELIER_IMAGE,
+  freeShippingThreshold: 25000,
+  standardShippingFee: 450,
+  supportEmail: 'concierge@maisonsolene.com',
+  supportPhone: '+91 22 4890 3120',
+  atelierAddress: '14 Kala Ghoda Heritage Lane, Fort, Mumbai 400001',
+};
+
+export const SEED_CATEGORIES: Omit<Category, 'createdAt' | 'updatedAt'>[] = [
+  {
+    id: 'cat-tote-bags',
+    name: 'Tote Bags',
+    slug: 'tote-bags',
+    description: 'Structured leather carryalls designed for workdays and departures.',
+    imageUrl: '/src/assets/images/bag_tote_espresso_1795428521859.jpg',
+    displayOrder: 1,
+    isActive: true,
+  },
+  {
+    id: 'cat-shoulder-bags',
+    name: 'Shoulder Bags',
+    slug: 'shoulder-bags',
+    description: 'Sculpted crescent silhouettes that sit effortlessly beneath the arm.',
+    imageUrl: '/src/assets/images/bag_shoulder_taupe_1795428521007.jpg',
+    displayOrder: 2,
+    isActive: true,
+  },
+  {
+    id: 'cat-sling-bags',
+    name: 'Sling Bags',
+    slug: 'sling-bags',
+    description: 'Hands-free crossbody companions crafted for city errands and travel.',
+    imageUrl: '/src/assets/images/bag_sling_beige_1795428696915.jpg',
+    displayOrder: 3,
+    isActive: true,
+  },
+  {
+    id: 'cat-handbags',
+    name: 'Handbags',
+    slug: 'handbags',
+    description: 'Timeless top-handle icons anchored by bespoke turn-lock hardware.',
+    imageUrl: '/src/assets/images/bag_handbag_ivory_1795428520193.jpg',
+    displayOrder: 4,
+    isActive: true,
+  },
+  {
+    id: 'cat-clutches',
+    name: 'Clutches',
+    slug: 'clutches',
+    description: 'Softly pleated evening silhouettes framed in warm brushed brass.',
+    imageUrl: '/src/assets/images/bag_clutch_champagne_1795428520888.jpg',
+    displayOrder: 5,
+    isActive: true,
+  },
+  {
+    id: 'cat-everyday-bags',
+    name: 'Everyday Bags',
+    slug: 'everyday-bags',
+    description: 'Relaxed suede and pebbled leather buckets built for daily ease.',
+    imageUrl: '/src/assets/images/bag_everyday_taupe_1795428520406.jpg',
+    displayOrder: 6,
+    isActive: true,
+  },
+];
+
+export const SEED_PRODUCTS: Omit<Product, 'createdAt' | 'updatedAt'>[] = [
+  {
+    id: 'prod-celeste-tote',
+    name: 'The Céleste Structured Tote',
+    slug: 'the-celeste-structured-tote',
+    description:
+      'Cut from full-grain Italian calfskin with clean architectural gussets, the Céleste Structured Tote balances executive utility with quiet grace. Features a central zippered laptop compartment, brass feet, and a signature brushed turn-lock.',
+    categoryId: 'cat-tote-bags',
+    categoryName: 'Tote Bags',
+    price: 36500,
+    discountPrice: 32500,
+    material: '100% Full-Grain Italian Pebbled Calfskin · Bonded Suede Lining',
+    dimensions: '36 cm W × 26 cm H × 14 cm D · Handle Drop 19 cm',
+    careInstructions:
+      'Store upright inside the supplied organic cotton dust bag. Condition twice yearly with neutral balm and avoid prolonged moisture.',
+    isBestseller: true,
+    isFeatured: true,
+    isNewArrival: false,
+    isPublished: true,
+    variations: [
+      {
+        variationId: 'celeste-espresso',
+        colorName: 'Dark Espresso',
+        colorCode: '#2B211B',
+        images: ['/src/assets/images/bag_tote_espresso_1795428521859.jpg'],
+        stock: 12,
+        price: 36500,
+      },
+      {
+        variationId: 'celeste-olive',
+        colorName: 'Muted Olive',
+        colorCode: '#5D6351',
+        images: ['/src/assets/images/bag_tote_olive_1795428520774.jpg'],
+        stock: 8,
+        price: 36500,
+      },
+    ],
+    totalStock: 20,
+    popularityScore: 98,
+  },
+  {
+    id: 'prod-lera-crescent',
+    name: 'The Léra Crescent Shoulder Bag',
+    slug: 'the-lera-crescent-shoulder-bag',
+    description:
+      'Defined by a fluid equestrian curve and an understated center buckle strap, the Léra Shoulder Bag drapes naturally along the silhouette while keeping daily essentials secure.',
+    categoryId: 'cat-shoulder-bags',
+    categoryName: 'Shoulder Bags',
+    price: 28900,
+    discountPrice: 26800,
+    material: 'Supple French Pebbled & Smooth Box Calfskin · Brushed Brass',
+    dimensions: '28 cm W × 18 cm H × 8 cm D · Adjustable Strap 22–30 cm',
+    careInstructions:
+      'Wipe gently with a dry microfibre cloth after wear. Keep away from direct sunlight when stored.',
+    isBestseller: true,
+    isFeatured: false,
+    isNewArrival: true,
+    isPublished: true,
+    variations: [
+      {
+        variationId: 'lera-taupe',
+        colorName: 'Sandstone Taupe',
+        colorCode: '#9E8D7B',
+        images: ['/src/assets/images/bag_shoulder_taupe_1795428521007.jpg'],
+        stock: 15,
+        price: 28900,
+      },
+      {
+        variationId: 'lera-ivory',
+        colorName: 'Warm Ivory',
+        colorCode: '#EDE6DA',
+        images: ['/src/assets/images/bag_shoulder_ivory_1795428697343.jpg'],
+        stock: 10,
+        price: 29500,
+      },
+    ],
+    totalStock: 25,
+    popularityScore: 94,
+  },
+  {
+    id: 'prod-solene-sling',
+    name: 'The Solène Crossbody Sling',
+    slug: 'the-solene-crossbody-sling',
+    description:
+      'Our namesake compact saddle sling pairs an artisanal thumb-press gold clasp with an accordion interior divided into three slim pockets for effortless city movement.',
+    categoryId: 'cat-sling-bags',
+    categoryName: 'Sling Bags',
+    price: 21500,
+    discountPrice: null,
+    material: 'Vegetable-Tanned Saddle Leather · Solid Brass Clasp',
+    dimensions: '22 cm W × 17 cm H × 7 cm D · Crossbody Strap 48–56 cm',
+    careInstructions:
+      'Vegetable-tanned hides develop a subtle warm sheen over time. Buff gently with a soft cotton cloth.',
+    isBestseller: false,
+    isFeatured: true,
+    isNewArrival: true,
+    isPublished: true,
+    variations: [
+      {
+        variationId: 'solene-beige',
+        colorName: 'Oat Beige',
+        colorCode: '#C7B8A5',
+        images: ['/src/assets/images/bag_sling_beige_1795428696915.jpg'],
+        stock: 18,
+        price: 21500,
+      },
+      {
+        variationId: 'solene-chocolate',
+        colorName: 'Dark Chocolate',
+        colorCode: '#38271E',
+        images: ['/src/assets/images/bag_sling_chocolate_1795428520475.jpg'],
+        stock: 14,
+        price: 21500,
+      },
+    ],
+    totalStock: 32,
+    popularityScore: 86,
+  },
+  {
+    id: 'prod-margaux-tophandle',
+    name: 'The Margaux Top-Handle Bag',
+    slug: 'the-margaux-top-handle-bag',
+    description:
+      'An heirloom trapeze silhouette sculpted in rigid box calf leather with hand-painted edge piping, a key clochette, and a detachable shoulder strap for formal or daytime wear.',
+    categoryId: 'cat-handbags',
+    categoryName: 'Handbags',
+    price: 44500,
+    discountPrice: 42000,
+    material: 'Structured Box Calf Leather · Lambskin Interior · 18k Gold-Tone Brass',
+    dimensions: '27 cm W × 21 cm H × 11 cm D · Detachable Strap Included',
+    careInstructions:
+      'Stuff lightly with acid-free tissue paper when not in use to preserve the structured trapeze lines.',
+    isBestseller: true,
+    isFeatured: true,
+    isNewArrival: false,
+    isPublished: true,
+    variations: [
+      {
+        variationId: 'margaux-ivory',
+        colorName: 'Alabaster Ivory',
+        colorCode: '#EFE9DD',
+        images: ['/src/assets/images/bag_handbag_ivory_1795428520193.jpg'],
+        stock: 6,
+        price: 44500,
+      },
+      {
+        variationId: 'margaux-olive',
+        colorName: 'Moss Olive',
+        colorCode: '#5E644F',
+        images: ['/src/assets/images/bag_handbag_olive_1795428521096.jpg'],
+        stock: 9,
+        price: 44500,
+      },
+    ],
+    totalStock: 15,
+    popularityScore: 96,
+  },
+  {
+    id: 'prod-elodie-clutch',
+    name: 'The Élodie Pleated Frame Clutch',
+    slug: 'the-elodie-pleated-frame-clutch',
+    description:
+      'Hand-gathered pleats of satin-finished calfskin meet a sculptural antique brass kiss-lock frame. Spacious enough for an evening phone, silk compact, and keys.',
+    categoryId: 'cat-clutches',
+    categoryName: 'Clutches',
+    price: 19800,
+    discountPrice: 18500,
+    material: 'Satin-Finish Nappa Calfskin · Sculpted Brass Frame',
+    dimensions: '29 cm W × 13 cm H × 7 cm D · Concealed Chain Included',
+    careInstructions:
+      'Avoid sharp jewellery contact against the fine Nappa pleats. Polish brass frame only with a dry cloth.',
+    isBestseller: false,
+    isFeatured: false,
+    isNewArrival: true,
+    isPublished: true,
+    variations: [
+      {
+        variationId: 'elodie-champagne',
+        colorName: 'Champagne Beige',
+        colorCode: '#D5C1A8',
+        images: ['/src/assets/images/bag_clutch_champagne_1795428520888.jpg'],
+        stock: 11,
+        price: 19800,
+      },
+      {
+        variationId: 'elodie-espresso',
+        colorName: 'Espresso Satin',
+        colorCode: '#2E221C',
+        images: ['/src/assets/images/bag_clutch_espresso_1795428520897.jpg'],
+        stock: 7,
+        price: 20400,
+      },
+    ],
+    totalStock: 18,
+    popularityScore: 84,
+  },
+  {
+    id: 'prod-camille-bucket',
+    name: 'The Camille Suede Bucket Bag',
+    slug: 'the-camille-suede-bucket-bag',
+    description:
+      'Crafted from velvety water-repellent calf suede anchored by a reinforced dark chocolate pebbled leather base, braided drawstring tassels, and dual top-handle and crossbody straps.',
+    categoryId: 'cat-everyday-bags',
+    categoryName: 'Everyday Bags',
+    price: 26500,
+    discountPrice: 24500,
+    material: 'Water-Repellent Calf Suede & Full-Grain Espresso Trim',
+    dimensions: '25 cm W × 27 cm H × 16 cm D · Dual Straps',
+    careInstructions:
+      'Brush suede gently in one direction using a soft crepe brush. Protect base leather with neutral cream.',
+    isBestseller: true,
+    isFeatured: false,
+    isNewArrival: false,
+    isPublished: true,
+    variations: [
+      {
+        variationId: 'camille-taupe',
+        colorName: 'Warm Taupe Suede',
+        colorCode: '#8C7A68',
+        images: ['/src/assets/images/bag_everyday_taupe_1795428520406.jpg'],
+        stock: 16,
+        price: 26500,
+      },
+      {
+        variationId: 'camille-olive',
+        colorName: 'Olive Suede',
+        colorCode: '#656A53',
+        images: ['/src/assets/images/bag_everyday_olive_1795428697449.jpg'],
+        stock: 4,
+        price: 26500,
+      },
+    ],
+    totalStock: 20,
+    popularityScore: 91,
+  },
+];
+
+export const SEED_COUPONS: Omit<Coupon, 'createdAt' | 'updatedAt'>[] = [
+  {
+    id: 'SOLENE10',
+    code: 'SOLENE10',
+    discountType: 'percentage',
+    discountValue: 10,
+    minOrderAmount: 15000,
+    maxDiscount: 6000,
+    isActive: true,
+  },
+  {
+    id: 'ATELIER2000',
+    code: 'ATELIER2000',
+    discountType: 'fixed',
+    discountValue: 2000,
+    minOrderAmount: 20000,
+    maxDiscount: 2000,
+    isActive: true,
+  },
+];
